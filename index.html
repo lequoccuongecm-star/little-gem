@@ -286,6 +286,21 @@ th,td{font-size:1rem}
 .row .amt small{display:block;font-size:.85rem;font-weight:600;opacity:.8;text-align:right}
 .ext-h{margin:1rem 0 .5rem;font-weight:700;color:#e8ecff}.calc.ext{margin-bottom:.6rem}.calc.ext small{display:block;margin-top:.25rem;font-size:.9rem;opacity:.75;font-weight:400}.calc.ext .free{white-space:nowrap;text-align:right}.calc.ext .free s{opacity:.6;margin-right:.3rem}.calc.ext .tot{border-top:1px solid rgba(255,255,255,.14);padding-top:.5rem;font-weight:700}
 @media print{.ext-h{color:#1b2233}}
+.gifts{margin:.4rem 0 1.4rem}
+.gtop{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.2rem;border-radius:20px;background:linear-gradient(120deg,rgba(255,215,106,.14),rgba(138,28,255,.14));border:1px solid rgba(255,215,106,.35);box-shadow:0 0 36px rgba(255,190,80,.16)}
+.gtop .gk{display:block;font-size:.9rem;opacity:.8;margin-bottom:.2rem}
+.gtop s{font-size:1.35rem;font-weight:800;opacity:.65}
+.gfree{text-align:right}.gfree span{display:block;font-size:.9rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.gfree b{font-size:2rem;font-weight:800;line-height:1.1;background:linear-gradient(110deg,#ffd76a,#ff9f43);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gl{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.7rem}
+.gi{display:grid;grid-template-columns:2.1rem 1fr auto;gap:.8rem;align-items:start;padding:.95rem 1rem;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1)}
+.gn{width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:#fff;background:var(--grad)}
+.gt b{display:block;font-weight:650;line-height:1.4}
+.gt small{display:block;margin-top:.35rem;font-size:.9rem;line-height:1.5;opacity:.75}
+.gp{text-align:right;white-space:nowrap}.gp s{display:block;font-size:.9rem;opacity:.6}
+.gp b{display:block;font-size:1.2rem;font-weight:800;background:linear-gradient(110deg,#ffd76a,#ff9f43);-webkit-background-clip:text;background-clip:text;color:transparent}
+.calc .gold{white-space:nowrap}.calc .gold s{opacity:.6;margin-right:.3rem}
+@media print{.gtop,.gi{background:#fff;border-color:#ccd;box-shadow:none}.gfree b,.gp b{color:#b06a00;background:none;-webkit-text-fill-color:#b06a00}.gn{color:#fff}}
 </style>
 </head>
 <body>
@@ -310,7 +325,7 @@ th,td{font-size:1rem}
       <div class="chips hl rv" style="--d:3"><span class="chip">🤖 AI hỗ trợ nhân viên</span><span class="chip">📊 Số liệu một màn hình</span><span class="chip">💬 Website có chat, AI</span><span class="chip">⏱ 20 tuần</span></div>
       <p class="pricebar rv" style="--d:3"><b>Giảm 100.000.000đ.</b><b>Tặng website chuẩn SEO, có chat và AI (trị giá 70.000.000đ).</b><span>Little Gem thanh toán 192.000.000đ, trả 6 đợt theo kết quả.</span></p>
       <details class="sumd rv" style="--d:3"><summary>Tóm tắt đề xuất</summary><div class="in brief">
-        <div><b>Nhận được</b>Nhân viên có AI hỗ trợ việc hằng ngày, như trả lời khách, soạn báo giá, tóm tắt tin nhắn trong ca. Số liệu từ 3 phần mềm hiện có gom về một màn hình. Tặng website nâng cấp có chat và AI hỗ trợ. Có 12 tháng bảo trợ công nghệ: hỗ trợ nhân viên dùng AI và đào tạo công nghệ mới. Tặng thêm 6 hỗ trợ, như hỗ trợ tuân thủ luật bảo vệ dữ liệu cá nhân.</div>
+        <div><b>Nhận được</b>Nhân viên có AI hỗ trợ việc hằng ngày, như trả lời khách, soạn báo giá, tóm tắt tin nhắn trong ca. Số liệu từ 3 phần mềm hiện có gom về một màn hình. Tặng website nâng cấp có chat và AI hỗ trợ. Có 12 tháng bảo trợ công nghệ: hỗ trợ nhân viên dùng AI và đào tạo công nghệ mới. Tặng thêm 6 hạng mục hỗ trợ (trị giá 155.000.000đ), gồm hỗ trợ tuân thủ pháp luật về bảo vệ dữ liệu cá nhân và đào tạo dùng AI cho việc bán phòng.</div>
         <div><b>Chi phí</b>Giá trọn gói 362.000.000đ, đã gồm 12 tháng bảo trợ công nghệ (tính từ ngày nghiệm thu). Ưu đãi đặc biệt 100.000.000đ và tặng website (70.000.000đ). Little Gem thanh toán 192.000.000đ, trả 6 đợt theo kết quả.</div>
         <div><b>Thời gian</b>20 tuần đến khi dùng chính thức.</div>
       </div></details>
@@ -345,10 +360,10 @@ th,td{font-size:1rem}
           <li>Được dạy dùng AI đúng cách và kiểm tra kết quả trước khi gửi khách.</li></ul></div></details></article>
       <article class="glass pad rv" data-tilt style="--d:3"><div class="ico">🛡</div><h3>An tâm và dùng lâu dài</h3><p>3RD đồng hành về công nghệ, Little Gem lo kinh doanh.</p>
         <details><summary>Cụ thể</summary><div class="in"><ul class="ticks">
-          <li>12 tháng bảo trợ công nghệ: hỗ trợ nhân viên dùng AI, đào tạo công nghệ mới. Hỗ trợ thêm việc tuân thủ luật bảo vệ dữ liệu cá nhân trong tổ chức.</li>
+          <li>12 tháng bảo trợ công nghệ: hỗ trợ nhân viên dùng AI, đào tạo công nghệ mới. Hỗ trợ thêm việc tuân thủ pháp luật về bảo vệ dữ liệu cá nhân trong tổ chức.</li>
           <li>Có người hỗ trợ tư vấn về mặt công nghệ khi cần.</li>
           <li>Nhân viên dùng AVI Legal, dữ liệu nằm trong doanh nghiệp.</li>
-          <li>Ai được xem thông tin gì do anh/chị chọn.</li>
+          <li>Ai được xem thông tin gì do Little Gem quyết định.</li>
           </ul></div></details></article>
     </div>
   </div>
@@ -369,7 +384,7 @@ th,td{font-size:1rem}
       <li>Nâng cấp website, thêm chat và AI.</li>
       <li>Đào tạo: 1 buổi nền tảng, 3 buổi theo bộ phận, kèm cặp trong suốt thời gian đồng hành.</li>
       <li>Bảo trợ công nghệ: hỗ trợ nhân viên dùng AI, đào tạo công nghệ mới.</li>
-      <li>Hỗ trợ thêm: tuân thủ luật bảo vệ dữ liệu cá nhân, hướng dẫn dùng ChatGPT và AI cho các kênh OTA.</li>
+      <li>Hỗ trợ thêm: tuân thủ pháp luật về bảo vệ dữ liệu cá nhân; đào tạo dùng AI cho đăng bài, chính sách giá, quảng cáo, phản hồi đánh giá và mã phòng trên các kênh đặt phòng trực tuyến.</li>
       <li>Sau khi dùng: hỗ trợ tư vấn về mặt công nghệ.</li></ul>
       </div></details>
     <details class="rv"><summary>Little Gem cùng chuẩn bị</summary><div class="in"><ul class="ticks">
@@ -381,7 +396,7 @@ th,td{font-size:1rem}
 
 <section class="s" id="ket-noi" data-slide>
   <div class="wrap">
-    <div class="head rv"><div class="eyebrow">Quản lý tập trung</div><h2>Dữ liệu gom về <span class="grad">một nơi</span></h2><p class="key">Số liệu đang nằm ở nhiều phần mềm. Chúng tôi gom lại để anh/chị xem một lần là thấy hết.</p></div>
+    <div class="head rv"><div class="eyebrow">Quản lý tập trung</div><h2>Dữ liệu gom về <span class="grad">một nơi</span></h2><p class="key">Số liệu đang nằm ở nhiều phần mềm. 3RD gom lại để cả khách sạn xem một lần là thấy hết.</p></div>
     <div class="map rv" id="map">
       <svg class="edges" aria-hidden="true" focusable="false"></svg>
       <div class="nodes in">
@@ -429,7 +444,7 @@ th,td{font-size:1rem}
     <article class="glass case"><h3>Đoàn xin báo giá</h3><div class="b"><b>Trước</b>Soạn tay từng dòng.</div><div class="a"><b>Có AI</b>Chọn mẫu, AI soạn, nhân viên xem lại rồi gửi.</div></article>
     <article class="glass case"><h3>Giao ca</h3><div class="b"><b>Trước</b>Ghi giấy, dễ sót việc.</div><div class="a"><b>Có AI</b>AI tóm tắt tin nhắn trong ca.</div></article>
     <article class="glass case"><h3>Lên kế hoạch kinh doanh và chính sách giá</h3><div class="b"><b>Trước</b>Tự xem số từng nơi, tự cân nhắc mức giá.</div><div class="a"><b>Có AI</b>AI tra cứu số liệu, xem hiện trạng bán phòng và đề xuất kế hoạch kinh doanh, chính sách giá phù hợp từng thời điểm. Quản lý xem lại và quyết định.</div></article>
-    <article class="glass case"><h3>Chủ hỏi tình hình tháng này</h3><div class="b"><b>Trước</b>Xin số từng bộ phận rồi ghép tay.</div><div class="a"><b>Có AI</b>Hỏi một câu, có số liệu kèm nguồn.</div></article>
+    <article class="glass case"><h3>Chủ đầu tư hỏi tình hình tháng này</h3><div class="b"><b>Trước</b>Xin số từng bộ phận rồi ghép tay.</div><div class="a"><b>Có AI</b>Hỏi một câu, có số liệu kèm nguồn.</div></article>
     <article class="glass case"><h3>Xem quy định trước khi ký hợp đồng</h3><div class="b"><b>Trước</b>Hỏi luật sư hoặc tự tìm.</div><div class="a"><b>Có AI (AVI Legal)</b>Tra nhanh quy định liên quan, kèm nguồn để người phụ trách kiểm tra. Dữ liệu nằm trong doanh nghiệp.</div></article>
   </div></div>
   <div class="wrap">
@@ -453,7 +468,7 @@ th,td{font-size:1rem}
 
 <section class="s" id="tien-do" data-slide>
   <div class="wrap">
-    <div class="head rv"><div class="eyebrow">Triển khai</div><h2>20 tuần, <span class="grad">kiểm tra từng bước</span></h2><p class="key">Anh/chị tự kiểm tra rồi hai bên cùng đồng ý (nghiệm thu) mới dùng chính thức.</p></div>
+    <div class="head rv"><div class="eyebrow">Triển khai</div><h2>20 tuần, <span class="grad">kiểm tra từng bước</span></h2><p class="key">Chủ đầu tư tự kiểm tra rồi hai bên cùng đồng ý (nghiệm thu) mới dùng chính thức.</p></div>
     <ol class="steps" id="steps">
       <li style="--i:0"><span class="w">Tuần 1–2</span><div><strong>Kiểm tra và thiết kế</strong><span>Xem lại các nguồn số liệu, thiết kế cách làm, đào tạo AI nền tảng.</span></div></li>
       <li style="--i:1"><span class="w">Tuần 3–6</span><div><strong>Gom số liệu</strong><span>Đưa số liệu về một nơi, so với phần mềm gốc cho khớp.</span></div></li>
@@ -461,7 +476,7 @@ th,td{font-size:1rem}
       <li style="--i:3"><span class="w">Tuần 12–16</span><div><strong>AVI và AI</strong><span>Chạy thử AVI Workplace, AVI Legal và website có chat, AI.</span></div></li>
       <li style="--i:4"><span class="w">Tuần 17–20</span><div><strong>Dùng thử và nghiệm thu</strong><span>Nhân viên dùng thử, 3 buổi đào tạo theo bộ phận, chỉnh sửa, nghiệm thu.</span></div></li>
     </ol>
-    <details class="rv"><summary>Khi nghiệm thu, anh/chị kiểm tra những gì</summary><div class="in"><ul class="ticks">
+    <details class="rv"><summary>Khi nghiệm thu, Chủ đầu tư kiểm tra những gì</summary><div class="in"><ul class="ticks">
       <li>Báo cáo trên màn hình số liệu khớp với phần mềm gốc.</li>
       <li>Thử quy trình duyệt giá phòng.</li>
       <li>Thử nhắn tin, gọi và giao việc trên AVI Workplace.</li>
@@ -486,18 +501,22 @@ th,td{font-size:1rem}
 
     <div class="sub rv">2. Bảo trợ công nghệ mỗi tháng gồm gì</div>
     <div class="rows">
-      <div class="glass row rv"><div><h3>Bảo trợ công nghệ</h3><p>3RD đồng hành cùng cả khách sạn về công nghệ:</p><ul class="ticks mini-t"><li><b>Cả đội dùng AVI Workplace:</b> chat, gọi thoại, gọi video, giao việc, báo giá, hợp đồng, dịch tự động, 5.000 lượt dùng AI mỗi tháng</li><li>Hỗ trợ trong quá trình nhân viên sử dụng AI</li><li>Đào tạo công nghệ mới</li><li>Hỗ trợ tư vấn về mặt công nghệ</li></ul></div><div class="amt">8.998.000đ<small>/tháng</small></div></div>
+      <div class="glass row rv"><div><h3>Bảo trợ công nghệ</h3><p>3RD đồng hành cùng cả khách sạn về công nghệ:</p><ul class="ticks mini-t"><li><b>Cả đội dùng AVI Workplace:</b> chat, gọi thoại, gọi video, giao việc, báo giá, hợp đồng, dịch tự động, 5.000 lượt dùng AI mỗi tháng</li><li>Hỗ trợ trong quá trình nhân viên sử dụng AI</li><li>Đào tạo công nghệ mới</li><li>Hỗ trợ tư vấn về mặt công nghệ</li></ul><p class="mini" style="margin-top:.7rem">Đã gồm trong giá trọn gói ở 12 tháng đầu.</p></div><div class="amt">8.998.000đ<small>/tháng</small></div></div>
     </div>
 
-    <div class="sub small rv">3. Cách tính số tiền Little Gem thanh toán, kèm hỗ trợ thêm</div>
+    <div class="sub rv">3. Hỗ trợ thêm dành cho Little Gem</div>
+    <div class="gifts">
+      <div class="gtop glass rv"><div><span class="gk">Tổng giá trị 6 hạng mục hỗ trợ thêm</span><s>155.000.000đ</s></div><div class="gfree"><span>Tặng</span><b>0đ</b></div></div>
+      <ol class="gl"><li class="gi rv" style="--d:1"><span class="gn">1</span><div class="gt"><b>Hỗ trợ tuân thủ pháp luật về bảo vệ dữ liệu cá nhân trong tổ chức</b></div><div class="gp"><s>50.000.000đ</s><b>0đ</b></div></li><li class="gi rv" style="--d:2"><span class="gn">2</span><div class="gt"><b>Đào tạo sử dụng AI soạn và đăng bài tự động trên website, mạng xã hội</b></div><div class="gp"><s>15.000.000đ</s><b>0đ</b></div></li><li class="gi rv" style="--d:0"><span class="gn">3</span><div class="gt"><b>Đào tạo sử dụng AI rà soát, tra cứu và đề xuất chính sách giá</b></div><div class="gp"><s>15.000.000đ</s><b>0đ</b></div></li><li class="gi rv" style="--d:1"><span class="gn">4</span><div class="gt"><b>Đào tạo sử dụng AI trong quảng cáo trực tuyến</b></div><div class="gp"><s>15.000.000đ</s><b>0đ</b></div></li><li class="gi rv" style="--d:2"><span class="gn">5</span><div class="gt"><b>Ứng dụng AI tự động phản hồi đánh giá của khách trên Booking, Agoda, TripAdvisor</b></div><div class="gp"><s>10.000.000đ</s><b>0đ</b></div></li><li class="gi rv" style="--d:0"><span class="gn">6</span><div class="gt"><b>Ứng dụng AI thiết lập mã phòng (SKU) mới trên các kênh đặt phòng trực tuyến (OTA)</b><small>Tăng giá trên mã phòng đang bán thường làm giảm lượt hiển thị, buộc khách sạn hạ giá trở lại. Mã phòng mới giúp bán ở mức giá cao hơn, đúng quy định của từng kênh.</small></div><div class="gp"><s>50.000.000đ</s><b>0đ</b></div></li></ol>
+    </div>
+
+    <div class="sub small rv">4. Số tiền Little Gem thanh toán</div>
     <div class="final rv">
-      <div class="calc"><div><span>Giá trị trọn gói (đã gồm 12 tháng bảo trợ công nghệ)</span><span>362.000.000đ</span></div><div><span>Ưu đãi đặc biệt</span><span>−100.000.000đ</span></div><div><span>Tặng website chuẩn SEO, có chat và AI</span><span>−70.000.000đ</span></div></div>
-      <div class="ext-h">Hỗ trợ thêm, tặng trong 12 tháng bảo trợ</div>
-      <div class="calc ext"><div><span>1. Hỗ trợ việc tuân thủ luật bảo vệ dữ liệu cá nhân trong tổ chức</span><span class="free"><s>50.000.000đ</s> 0đ</span></div><div><span>2. Hướng dẫn dùng ChatGPT hỗ trợ đăng bài tự động</span><span class="free"><s>15.000.000đ</s> 0đ</span></div><div><span>3. Hướng dẫn dùng ChatGPT rà soát, tra cứu, đề xuất giá</span><span class="free"><s>15.000.000đ</s> 0đ</span></div><div><span>4. Hướng dẫn chạy quảng cáo trên ChatGPT</span><span class="free"><s>15.000.000đ</s> 0đ</span></div><div><span>5. Dùng AI trả lời đánh giá của khách trên Booking, Agoda, TripAdvisor tự động</span><span class="free"><s>10.000.000đ</s> 0đ</span></div><div><span>6. Dùng AI tạo mã phòng (SKU) mới trên các kênh OTA<small>Tăng giá trên mã phòng cũ thường làm giảm lượt hiển thị, khách sạn lại phải hạ giá. Mã mới giúp bán giá cao hơn, theo đúng quy định từng kênh.</small></span><span class="free"><s>50.000.000đ</s> 0đ</span></div><div class="tot"><span>Tổng giá trị hỗ trợ thêm</span><span class="free"><s>155.000.000đ</s> 0đ</span></div></div>
+      <div class="calc"><div><span>Giá trị trọn gói (đã gồm 12 tháng bảo trợ công nghệ)</span><span>362.000.000đ</span></div><div><span>Ưu đãi đặc biệt</span><span>−100.000.000đ</span></div><div><span>Tặng website chuẩn SEO, có chat và AI</span><span>−70.000.000đ</span></div><div><span>Hỗ trợ thêm (6 hạng mục ở trên)</span><span class="gold"><s>155.000.000đ</s> 0đ</span></div></div>
       <div class="pay"><span>Little Gem thanh toán</span><strong id="pay" data-v="192000000">192.000.000đ</strong></div>
     </div>
-    <p class="later small rv">192.000.000đ trả làm 6 đợt. Mỗi đợt chỉ trả khi anh/chị đã nhận được kết quả tương ứng.</p>
-    <details class="rv"><summary>6 đợt thanh toán</summary><div class="in"><p class="mini" style="margin:0 0 .6rem">Mỗi đợt chỉ trả khi anh/chị đã nhận đúng kết quả ghi bên dưới.</p><ol class="pl"><li class="it"><span class="no">1</span><div><div class="tt"><strong>Bắt đầu</strong><span class="am">30.000.000đ</span></div><p>Trả khi hai bên ký hợp đồng. 3RD bắt đầu kiểm tra số liệu, thiết kế cách làm và đào tạo AI nền tảng cho cả đội.</p></div></li><li class="it"><span class="no">2</span><div><div class="tt"><strong>Chốt cách làm</strong><span class="am">25.000.000đ</span></div><p>Trả khi anh/chị đã nhận kết quả kiểm tra, xem bản minh họa và đồng ý cách làm.</p></div></li><li class="it"><span class="no">3</span><div><div class="tt"><strong>Số liệu về một nơi</strong><span class="am">35.000.000đ</span></div><p>Trả khi số liệu từ 3 phần mềm đã về chung một nơi và khớp với phần mềm gốc.</p></div></li><li class="it"><span class="no">4</span><div><div class="tt"><strong>Bản dùng thử đầy đủ</strong><span class="am">40.000.000đ</span></div><p>Trả khi anh/chị đã nhận bản thử để tự dùng: màn hình số liệu, quản lý giá phòng, AVI Workplace, AVI Legal và website có chat, AI.</p></div></li><li class="it"><span class="no">5</span><div><div class="tt"><strong>Nhân viên dùng được</strong><span class="am">32.000.000đ</span></div><p>Trả khi 3 buổi đào tạo theo bộ phận đã xong và nhân viên đã thử làm việc thật.</p></div></li><li class="it"><span class="no">6</span><div><div class="tt"><strong>Nghiệm thu</strong><span class="am">30.000.000đ</span></div><p>Trả khi đã chỉnh sửa xong theo góp ý, hai bên ký nghiệm thu và bắt đầu dùng chính thức.</p></div></li><li class="it tot"><span class="no"></span><div><div class="tt"><strong>Tổng</strong><span class="am">192.000.000đ</span></div></div></li></ol>
+    <p class="later small rv">192.000.000đ trả làm 6 đợt. Mỗi đợt chỉ trả khi Chủ đầu tư đã nhận được kết quả tương ứng.</p>
+    <details class="rv"><summary>6 đợt thanh toán</summary><div class="in"><p class="mini" style="margin:0 0 .6rem">Mỗi đợt chỉ trả khi Chủ đầu tư đã nhận đúng kết quả ghi bên dưới.</p><ol class="pl"><li class="it"><span class="no">1</span><div><div class="tt"><strong>Bắt đầu</strong><span class="am">30.000.000đ</span></div><p>Trả khi hai bên ký hợp đồng. 3RD bắt đầu kiểm tra số liệu, thiết kế cách làm và đào tạo AI nền tảng cho cả đội.</p></div></li><li class="it"><span class="no">2</span><div><div class="tt"><strong>Chốt cách làm</strong><span class="am">25.000.000đ</span></div><p>Trả khi Chủ đầu tư đã nhận kết quả kiểm tra, xem bản minh họa và đồng ý cách làm.</p></div></li><li class="it"><span class="no">3</span><div><div class="tt"><strong>Số liệu về một nơi</strong><span class="am">35.000.000đ</span></div><p>Trả khi số liệu từ 3 phần mềm đã về chung một nơi và khớp với phần mềm gốc.</p></div></li><li class="it"><span class="no">4</span><div><div class="tt"><strong>Bản dùng thử đầy đủ</strong><span class="am">40.000.000đ</span></div><p>Trả khi Chủ đầu tư đã nhận bản thử để tự dùng: màn hình số liệu, quản lý giá phòng, AVI Workplace, AVI Legal và website có chat, AI.</p></div></li><li class="it"><span class="no">5</span><div><div class="tt"><strong>Nhân viên dùng được</strong><span class="am">32.000.000đ</span></div><p>Trả khi 3 buổi đào tạo theo bộ phận đã xong và nhân viên đã thử làm việc thật.</p></div></li><li class="it"><span class="no">6</span><div><div class="tt"><strong>Nghiệm thu</strong><span class="am">30.000.000đ</span></div><p>Trả khi đã chỉnh sửa xong theo góp ý, hai bên ký nghiệm thu và bắt đầu dùng chính thức.</p></div></li><li class="it tot"><span class="no"></span><div><div class="tt"><strong>Tổng</strong><span class="am">192.000.000đ</span></div></div></li></ol>
       </div></details>
   </div>
 </section>
@@ -507,7 +526,7 @@ th,td{font-size:1rem}
     <div class="head rv"><div class="eyebrow">Bắt đầu</div><h2>Chủ đầu tư xác nhận <span class="grad">2 việc</span> để bắt đầu</h2></div>
     <div class="glass pad rv"><ol class="pl">
       <li class="it"><span class="no">1</span><div><div class="tt"><strong>Đồng ý đề xuất</strong></div><p>Phạm vi, tiến độ 20 tuần và 192.000.000đ trả 6 đợt như trên.</p></div></li>
-      <li class="it" style="border-bottom:0"><span class="no">2</span><div><div class="tt"><strong>Chọn ngày khởi động</strong></div><p>Ngày anh/chị muốn bắt đầu.</p></div></li>
+      <li class="it" style="border-bottom:0"><span class="no">2</span><div><div class="tt"><strong>Chọn ngày khởi động</strong></div><p>Ngày Chủ đầu tư muốn bắt đầu.</p></div></li>
     </ol></div>
     <div class="cta rv" style="display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem"><a class="btn main" href="mailto:cuong@3rd.one?subject=Little%20Gem%20%C4%91%E1%BB%93ng%20%C3%BD%20tri%E1%BB%83n%20khai&body=T%C3%B4i%20%C4%91%E1%BB%93ng%20%C3%BD%20tri%E1%BB%83n%20khai.%20Hai%20b%C3%AAn%20th%E1%BB%91ng%20nh%E1%BA%A5t%20h%E1%BB%A3p%20%C4%91%E1%BB%93ng%20v%C3%A0%20ng%C3%A0y%20kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng.%0A%0ANg%C3%A0y%20kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng%20mong%20mu%E1%BB%91n%3A%20">Đồng ý triển khai</a><a class="btn" href="tel:0902616320">Gọi trao đổi thêm</a></div>
   </div>
